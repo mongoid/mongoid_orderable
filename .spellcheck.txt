@@ -8,6 +8,7 @@ config
 configs
 configurability
 dblock
+Dependabot
 dsci
 Gemfile
 Github
@@ -41,6 +42,7 @@ RSpec
 RuboCop
 rubocop
 RubyGems
+SHAs
 SimpleCov
 tomasc
 TTL
