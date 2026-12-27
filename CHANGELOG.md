@@ -1,5 +1,7 @@
 ### 6.0.9 (Next)
 
+* [#98](https://github.com/mongoid/mongoid_orderable/pull/98): Pin GitHub Actions to commit SHAs, and have Dependabot update ruby-gem-release and its release workflow in one pull request, without `.ruby-version`, whose Ruby 2.7 is too old for it - [@dblock](https://github.com/dblock).
+* [#98](https://github.com/mongoid/mongoid_orderable/pull/98): Upgrade ruby-gem-release to 0.12.0 - [@dblock](https://github.com/dblock).
 * Your contribution here.
 
 ### 6.0.8 (2026/11/24)
